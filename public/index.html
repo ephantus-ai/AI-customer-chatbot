@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Support Bot</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="title">AI Customer Support</div>
+        <div class="subtitle">Ask a question and get help</div>
+      </header>
+
+      <main class="chat" id="chat"></main>
+
+      <footer class="composer">
+        <form id="form" autocomplete="off">
+          <input
+            id="message"
+            type="text"
+            placeholder="Type your question..."
+            maxlength="2000"
+          />
+          <button type="submit">Send</button>
+        </form>
+        <div class="hint" id="status"></div>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+

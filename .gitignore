@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Env / secrets
+.env
+
+# OS / editor
+*.log
+.DS_Store
+.vscode/
+.idea/
+

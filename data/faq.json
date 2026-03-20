@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "id": "faq-shipping-times",
+      "title": "Shipping times",
+      "tags": ["shipping", "delivery", "timeline"],
+      "answer": "Most orders arrive within 3-7 business days after processing. International delivery can take 7-21 business days depending on customs."
+    },
+    {
+      "id": "faq-return-window",
+      "title": "Return window",
+      "tags": ["returns", "refunds", "policy"],
+      "answer": "You can request a return within 30 days of delivery. Items must be unused and in original packaging. Refunds are typically issued after we receive and inspect the return."
+    },
+    {
+      "id": "faq-refund-method",
+      "title": "Refund method",
+      "tags": ["billing", "refunds"],
+      "answer": "Refunds are issued to the original payment method. Please allow 5-10 business days for the bank or card issuer to process the refund."
+    },
+    {
+      "id": "faq-order-tracking",
+      "title": "Tracking an order",
+      "tags": ["shipping", "tracking", "status"],
+      "answer": "Once your order ships, we send a confirmation email with tracking details. If you don’t see it, check your spam folder or share your order number with support."
+    },
+    {
+      "id": "faq-login-troubleshooting",
+      "title": "Can’t log in",
+      "tags": ["account", "technical support", "login", "password"],
+      "answer": "Try resetting your password using the “Forgot password?” link. If you still can’t sign in, confirm you’re using the correct email address and clear your browser cache."
+    }
+  ]
+}
+
